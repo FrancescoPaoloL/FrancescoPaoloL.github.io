@@ -10,7 +10,7 @@ permalink: /about/
 <footer>Yamamoto Tsunetomo, <cite>Hagakure</cite> (translated by William Scott Wilson)</footer>
 </blockquote>
 
-## About Me (updated 10-2026)
+## About Me (updated 01-2027)
 I'm a Senior Backend Engineer working on AI security. My background is .NET/Azure production systems, monitoring, and incident response.
 
 AI is going to be part of the systems we build, whether we are ready for it or not. I'm interested in understanding how these systems actually work, where their trust boundaries are, and what can go wrong before we start relying on them in practice.
@@ -19,11 +19,11 @@ I build tools that make the implicit trust model in LLM systems explicit. I come
 
 My open-source projects:
 
-* [llmSecurityDemo](https://github.com/FrancescoPaoloL/llmSecurityDemo): detects vulnerabilities from the OWASP LLM Top 10.
-* [llm-tollgate-poc](https://github.com/FrancescoPaoloL/llm-tollgate-poc): a gateway between agents and their tools, built around the difference between trust, authorization and containment.
-* [imgpoison](https://github.com/FrancescoPaoloL/imgpoison): steganography for adversarial input.
+* [llmSecurityDemo](https://github.com/FrancescoPaoloL/llmSecurityDemo): detects vulnerabilities from the OWASP LLM Top 10 (update to the 2025 edition in progress).
+* [llm-tollgate-poc](https://github.com/FrancescoPaoloL/llm-tollgate-poc): a didactic gateway between agents and their tools, built around the difference between trust, authorization and containment.
+* [imgpoison](https://github.com/FrancescoPaoloL/imgpoison): steganography for adversarial input, in C. Measured result: the hidden payload survives heavy noise but not a light blur.
 * [lockfile-analyzer](https://github.com/FrancescoPaoloL/lockfile-analyzer): supply-chain analysis for npm lockfiles.
-* [xsa_POC](https://github.com/FrancescoPaoloL/xsa_POC): a replication study on GPT-2 internals.
+* [xsa_POC](https://github.com/FrancescoPaoloL/xsa_POC): a replication study on GPT-2 internals. The paper reports a monotonic trend, I found a U.
 
 
 I also write about AI, security, and the assumptions we make around these systems here. The writing is not always technical; it is often where I explore a question before turning it into an engineering problem.
@@ -34,20 +34,20 @@ I also write about AI, security, and the assumptions we make around these system
 .NET Core/Framework, C#, Docker, Kubernetes, MS SQL Server, Couchbase, Jenkins, Git, xUnit
 
 **Monitoring & Operations:**
-Splunk (Certified), AppDynamics, Dynatrace, ServiceNow, Jira
+Splunk, AppDynamics, Dynatrace, ServiceNow, Jira
 
 **Security & AI Research:**
 OWASP LLM Top 10, LLM security testing, prompt injection analysis, agent tool-call security, supply chain risk (npm), steganography, llama.cpp, GGUF internals
 
 ---
 ## Current Role
-*Allocated to Swiss financial services client* as Near-Shore KTLO team member maintaining business-critical .NET applications and batch procedures. Resolving incidents under SLA, delivering code on time, managing containerized deployments.
+*Allocated to a Swiss financial services client* as Near-Shore KTLO team member maintaining business-critical .NET applications and batch procedures. Resolving incidents under SLA, delivering code on time, managing containerized deployments. Running daily monitoring checks to catch problems before they become incidents.
 
 ---
 ## Certifications
-- Splunk Core Certified Power User
-- Microsoft Certified Azure AI Engineer Associate
-- Microsoft Certified Azure Developer Associate
+- Splunk Core Certified Power User (valid until Jan 2027)
+- Microsoft Certified Azure AI Engineer Associate (valid until Feb 2027)
+- Microsoft Certified Azure Developer Associate (valid until Apr 2027)
 - Microsoft Certified Solutions Associate: Web Applications
 - Neo4j Certified Professional
 - Couchbase Associate .NET Developer
